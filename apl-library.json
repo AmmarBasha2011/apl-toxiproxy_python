@@ -1,20 +1,20 @@
 {
-  "name": "toxiproxy_python",
-  "package": "toxiproxy-python",
-  "version": "1.0.0",
-  "title": "مكتبة toxiproxy_python — مكتبة toxiproxy للغة APL للغة APL",
-  "description": "مكتبة toxiproxy للغة APL. كلمات عربية للغة APL تلف حزمة toxiproxy.",
-  "entry": "toxiproxy_python_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "toxiproxy-python"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "toxiproxy_python"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-toxiproxy_python"
+ "name": "toxiproxy_python",
+ "package": "toxiproxy-python",
+ "version": "1.0.0",
+ "title": "مكتبة toxiproxy_python للغة APL",
+ "description": "مكتبة toxiproxy للغة APL. كلمات عربية للغة APL تلف حزمة toxiproxy.",
+ "entry": "toxiproxy_python_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "toxiproxy-python"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "toxiproxy_python"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-toxiproxy_python"
 }
